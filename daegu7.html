@@ -331,6 +331,10 @@ main{
 .kakao-button{
   background:var(--yellow);
   color:#241e12;
+  font-size:clamp(14px,4.2vw,18px);
+  line-height:1.4;
+  white-space:nowrap;
+  padding:14px 8px;
 }
 #quote{
   scroll-margin-top:20px;
@@ -860,7 +864,7 @@ fetchpriority="high">
 </div>
 
 <div class="notice">
-견적내용 복사 버튼을 누른 후 에버코리아 카카오톡 공식채널 1:1 상담창에 붙여넣어 주세요. 장비 사진도 함께 보내주시면 매입 상담에 도움이 됩니다.
+견적내용 복사 버튼을 누른 후 카카오톡 공식채널 1:1 상담창에 붙여넣어 주세요. 장비 사진도 함께 보내주시면 매입 상담에 도움이 됩니다.
 </div>
 
 <p class="help">입력하신 정보는 이 홈페이지에서 별도로 서버에 저장하거나 자동 전송하지 않습니다. 고객님께서 직접 복사하여 상담창으로 보내는 방식입니다.</p>
@@ -874,8 +878,9 @@ fetchpriority="high">
 <a class="button kakao-button"
 href="https://pf.kakao.com/_DxcxaaX/chat"
 target="_blank"
-rel="noopener noreferrer">
-에버코리아 카카오톡 1:1 무료견적 상담
+rel="noopener noreferrer"
+aria-label="카카오톡 공식채널 1대1 무료견적 상담">
+카톡 무료견적 보기
 </a>
 
 </form>
@@ -928,7 +933,7 @@ A. 마지막 영업일과 임대차 계약 종료일, 출입구 크기, 장비 �
 <details>
 <summary>Q. 견적내용을 복사한 후 어떻게 보내나요?</summary>
 <div class="answer">
-A. 견적내용 복사 버튼을 누른 후 에버코리아 카카오톡 공식채널 1:1 상담창에 붙여넣어 주세요. 장비 전체사진과 모델명 사진도 함께 보내주시면 됩니다.
+A. 견적내용 복사 버튼을 누른 후 카톡 무료견적 보기 버튼을 눌러 상담창에 붙여넣어 주세요. 장비 전체사진과 모델명 사진도 함께 보내주시면 됩니다.
 </div>
 </details>
 </section>
@@ -1225,7 +1230,7 @@ kimsuyoung0118@naver.com
       }
 
       status.textContent =
-        "견적내용이 복사되었습니다. 카카오톡 1:1 상담창에 붙여넣어 주세요.";
+        "견적내용이 복사되었습니다. 카톡 무료견적 보기 버튼을 눌러 상담창에 붙여넣어 주세요.";
     }else{
       showManualCopy(text);
     }
